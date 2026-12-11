@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f3f5f0;
+    color: #29352d;
+    min-height: 100vh;
+    padding: 45px 20px;
+}
+
+.container {
+    max-width: 680px;
+    margin: auto;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 34px;
+    font-weight: 600;
+    color: #293c30;
+    margin-bottom: 7px;
+}
+
+header p {
+    color: #7d887e;
+    font-size: 14px;
+}
+
+/* Summary */
+
+.summary {
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: #344f3d;
+    color: white;
+    padding: 27px 30px;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+.summary-card::after {
+    content: "₹";
+    position: absolute;
+    right: 30px;
+    top: 5px;
+    font-size: 110px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.07);
+}
+
+.summary-card p {
+    font-size: 14px;
+    color: #d0ddcf;
+    margin-bottom: 10px;
+}
+
+.summary-card h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+}
+
+/* Expense Form */
+
+.expense-form,
+.expense-list {
+    background: #ffffff;
+    padding: 27px;
+    border-radius: 15px;
+    margin-bottom: 22px;
+    border: 1px solid #e9ede6;
+}
+
+.expense-form h2,
+.expense-list h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 22px;
+    color: #344638;
+}
+
+.input-group {
+    margin-bottom: 17px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #566359;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dfe5dc;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    color: #29352d;
+    background: #fbfcfa;
+    transition: 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #64866c;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(100, 134, 108, 0.10);
+}
+
+.input-group input::placeholder {
+    color: #aab2aa;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #64866c;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #4d7055;
+}
+
+/* Expense List */
+
+.expense-list h2 {
+    margin-bottom: 18px;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0eb;
+    gap: 12px;
+}
+
+.expense-item:last-child {
+    border-bottom: none;
+}
+
+.expense-details h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #39483d;
+    margin-bottom: 5px;
+}
+
+.expense-details p {
+    font-size: 12px;
+    color: #929b92;
+}
+
+.expense-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.expense-amount {
+    font-size: 14px;
+    font-weight: 700;
+    color: #344f3d;
+    white-space: nowrap;
+}
+
+.delete-btn {
+    width: auto;
+    padding: 7px 11px;
+    background: #f8eeeb;
+    color: #b45f50;
+    font-size: 12px;
+    border-radius: 6px;
+}
+
+.delete-btn:hover {
+    background: #f1dcd6;
+    color: #934536;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 25px 10px;
+    color: #9ba49b;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    .expense-form,
+    .expense-list {
+        padding: 21px;
+    }
+
+    .summary-card {
+        padding: 24px;
+    }
+
+    .expense-right {
+        gap: 8px;
+    }
+}
+
